@@ -5,15 +5,44 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kanchan Bisht - Research Profile</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&display=swap">
+  <style>
+    .invite { font-family: "Cormorant Garamond", Garamond, Georgia, serif; font-style: italic; font-weight: 600; font-size: 1rem; line-height: 1.5; }
+    .tabs-scroll { scrollbar-width: none; }
+    .tabs-scroll::-webkit-scrollbar { display: none; }
+    .tab[aria-current="true"] { color: #4f46e5; border-bottom-color: #4f46e5; }
+    @media (max-width: 1023px) {
+      .tabs-scroll { -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 2rem; }
+    }
+  </style>
 </head>
 <body class="min-h-screen bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <nav class="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200" aria-label="Sections">
+    <div class="max-w-6xl mx-auto px-4">
+      <ul class="tabs-scroll relative flex gap-1 overflow-x-auto text-sm font-medium">
+        <li><a href="#about" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">About</a></li>
+        <li><a href="#research-interests" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Research Interests</a></li>
+        <li><a href="#publications" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Publications</a></li>
+        <li><a href="#talks" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Talks</a></li>
+        <li><a href="#education" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Education</a></li>
+        <li><a href="#positions" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Positions</a></li>
+        <li><a href="#teaching" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Teaching</a></li>
+        <li><a href="#supervision" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Supervision</a></li>
+        <li><a href="#honors" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Honors</a></li>
+        <li><a href="#contact" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
 
   <div class="max-w-6xl mx-auto px-4 py-8 md:py-12 lg:py-16">
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
       
-      <div class="lg:col-span-1 lg:sticky lg:top-8 space-y-6">
+      <div class="lg:col-span-1 lg:sticky lg:top-20 space-y-6">
         
-        <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 text-center lg:text-left space-y-4">
+        <div id="about" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 text-center lg:text-left space-y-4">
           <div class="flex justify-center lg:justify-start">
             <div class="w-44 h-44 rounded-2xl overflow-hidden border-2 border-slate-200 shadow-md bg-slate-100">
               <img src="ab.jpeg" alt="Kanchan Bisht" class="w-full h-full object-cover">
@@ -26,10 +55,17 @@
             <p class="text-slate-500 text-sm font-medium">Center of Cyber Security (CCS), IIT Hyderabad</p>
           </div>
           
-          <p class="text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-4 text-justify">
-            I am a Postdoctoral Researcher at the Center of Cyber Security (CCS), IIT Hyderabad. I did my PhD at IIT Hyderabad, advised by <strong>Dr. Maria Francis</strong>. 
-            My research focuses on the design and analysis of privacy-preserving authentication schemes in the classical setting. 
-            I am also interested in post-quantum privacy-preserving alternatives based on lattice-based primitives.
+          <div class="text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-4 text-left space-y-3">
+            <p>
+              My research lies at the intersection of cryptography, privacy, and secure authentication. I design and analyze advanced signature primitives, such as blind signatures, blind multi-signatures, and anonymous credentials with revocation, that offer strong security guarantees without revealing more about users than necessary. More recently, I have been exploring how to build these primitives in the post-quantum setting from lattices.
+            </p>
+            <p>
+              I received my PhD in Computer Science and Engineering from IIT Hyderabad, advised by <a href="https://sites.google.com/view/maria-francis/home" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:underline">Dr. Maria Francis</a>.
+            </p>
+          </div>
+
+          <p class="invite border-l-2 border-indigo-400 pl-3 text-left text-slate-700">
+            I welcome discussions and collaborations on advanced signatures, privacy-preserving technologies (PETs), and lattice-based cryptography.
           </p>
           
          <div class="grid grid-cols-2 gap-2 pt-2 text-xs">
@@ -44,7 +80,7 @@
           </div>
         </div> 
 
-       <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
+       <div id="research-interests" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
           <h2 class="text-sm font-bold uppercase tracking-wider text-slate-400">Research Interests</h2>
           <div class="flex flex-wrap gap-2">
             <span class="px-3 py-1 bg-indigo-50/60 text-indigo-700 text-xs font-medium rounded-lg border border-indigo-100/40">Privacy-Preserving Auth</span>
@@ -56,7 +92,7 @@
           </div>
         </div>
 
-        <div class="bg-slate-900 text-slate-200 rounded-2xl p-6 space-y-4 shadow-sm">
+        <div id="contact" class="scroll-mt-20 bg-slate-900 text-slate-200 rounded-2xl p-6 space-y-4 shadow-sm">
           <h2 class="text-sm font-bold uppercase tracking-wider text-slate-400">Contact</h2>
           <div class="space-y-3 text-xs md:text-sm">
             <a href="mailto:kanchan.bisht@prjt.cse.iith.ac.in" class="flex items-center gap-3 hover:text-white transition-colors group">
@@ -74,7 +110,7 @@
 
       <div class="lg:col-span-2 space-y-6">
 
-        <section id="publications" class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 md:p-8 space-y-6">
+        <section id="publications" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 md:p-8 space-y-6">
           <div class="border-b border-slate-100 pb-4">
             <h2 class="text-2xl font-bold tracking-tight text-slate-900">Selected Publications</h2>
           </div>
@@ -112,16 +148,6 @@
 
             <div class="group relative bg-slate-50/50 hover:bg-slate-50 p-4 rounded-xl border border-slate-100 transition-all">
               <div class="flex flex-wrap items-center gap-2 mb-2">
-                <span class="px-2 py-0.5 bg-amber-100 text-amber-800 text-[10px] font-bold uppercase rounded tracking-wider">Preprint</span>
-                <span class="text-xs font-semibold text-slate-500">2025</span>
-              </div>
-              <h3 class="font-semibold text-slate-900 mb-1 group-hover:text-indigo-600 transition-colors"><a href="https://github.com/bishtkanchan/bishtkanchan.github.io/blob/main/On_formalizing_Knowledge_Soundness_of_Non_Interactive_ZK_LaBRADOR.pdf" target="_blank" rel="noopener noreferrer">“On Formalizing Knowledge Soundness of Non-Interactive ZK-LaBRADOR”</a></h3>
-              <p class="text-sm text-slate-600">Keerthi Aiswarya Varshini*, <strong>Kanchan Bisht*</strong>, and Maria Francis.</p>
-              <p class="text-xs text-slate-400 mt-1">*Equal contribution.</p>
-            </div>
-
-            <div class="group relative bg-slate-50/50 hover:bg-slate-50 p-4 rounded-xl border border-slate-100 transition-all">
-              <div class="flex flex-wrap items-center gap-2 mb-2">
                 <span class="px-2 py-0.5 bg-emerald-100 text-emerald-800 text-[10px] font-bold uppercase rounded tracking-wider">Conference</span>
                 <span class="text-xs font-semibold text-slate-500">ASIA CCS 2024</span>
               </div>
@@ -151,7 +177,7 @@
           </div>
         </section>
 
-        <section class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 md:p-8 space-y-6">
+        <section id="talks" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 md:p-8 space-y-6">
           <div class="border-b border-slate-100 pb-4">
             <h2 class="text-2xl font-bold tracking-tight text-slate-900">Talks & Presentations</h2>
           </div>
@@ -193,7 +219,7 @@
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           
-          <section class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-6">
+          <section id="education" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-6">
             <h2 class="text-xl font-bold tracking-tight text-slate-900 border-b border-slate-100 pb-3">Education</h2>
             <div class="relative border-l border-slate-200 pl-4 ml-2 space-y-6 text-sm">
               <div class="relative">
@@ -218,7 +244,7 @@
           </section>
 
           <div class="space-y-6">
-            <section class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
+            <section id="positions" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
               <h2 class="text-xl font-bold tracking-tight text-slate-900 border-b border-slate-100 pb-3">Positions</h2>
               <div class="space-y-3 text-xs md:text-sm">
                 <div>
@@ -229,7 +255,7 @@
               </div>
             </section>
 
-            <section class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
+            <section id="teaching" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
               <h2 class="text-xl font-bold tracking-tight text-slate-900 border-b border-slate-100 pb-3">Teaching Experience</h2>
               <div class="space-y-3 text-xs md:text-sm">
                 <div>
@@ -245,7 +271,19 @@
               </div>
             </section>
 
-            <section class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
+            <section id="supervision" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
+              <h2 class="text-xl font-bold tracking-tight text-slate-900 border-b border-slate-100 pb-3">Student Supervision</h2>
+              <div class="space-y-3 text-xs md:text-sm">
+                <div>
+                  <h4 class="font-semibold text-slate-800">MS Thesis Co-supervision</h4>
+                  <p class="text-slate-600 text-xs mt-0.5"><a href="https://github.com/bishtkanchan/bishtkanchan.github.io/blob/main/On_formalizing_Knowledge_Soundness_of_Non_Interactive_ZK_LaBRADOR.pdf" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:underline">“On Formalizing Knowledge Soundness of Non-Interactive ZK-LaBRADOR”</a></p>
+                  <p class="text-slate-500 text-xs mt-0.5">Student: Keerthi Aiswarya Varshini (IISER Tirupati)</p>
+                  <p class="text-[11px] text-slate-400 font-medium">IIT Hyderabad • 2025</p>
+                </div>
+              </div>
+            </section>
+
+            <section id="honors" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
               <h2 class="text-xl font-bold tracking-tight text-slate-900 border-b border-slate-100 pb-3">Honors & Fellowships</h2>
               <ul class="space-y-2 text-sm text-slate-700 font-medium">
                 <li class="flex items-center gap-2">
@@ -266,6 +304,59 @@
       </div>
     </div>
   </div>
+
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+      var desktop = window.matchMedia('(min-width: 1024px)');
+      var sidebarIds = ['about', 'research-interests', 'contact'];
+      var lockTimer = null;
+
+      function setActive(id) {
+        tabs.forEach(function (t) {
+          if (t.getAttribute('href') === '#' + id) {
+            t.setAttribute('aria-current', 'true');
+            var bar = t.closest('.tabs-scroll');
+            if (bar && bar.scrollWidth > bar.clientWidth) {
+              bar.scrollTo({ left: t.offsetLeft - (bar.clientWidth - t.offsetWidth) / 2, behavior: 'smooth' });
+            }
+          } else {
+            t.removeAttribute('aria-current');
+          }
+        });
+      }
+
+      function update() {
+        if (lockTimer) return;
+        var y = window.scrollY + 120;
+        var best = 'about', bestTop = -Infinity;
+        tabs.forEach(function (t) {
+          var id = t.getAttribute('href').slice(1);
+          // On wide screens the sidebar stays in view, so only the main column decides.
+          if (desktop.matches && sidebarIds.indexOf(id) !== -1) return;
+          var el = document.getElementById(id);
+          if (!el) return;
+          var top = el.getBoundingClientRect().top + window.scrollY;
+          if (top <= y && top > bestTop) { best = id; bestTop = top; }
+        });
+        var atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+        if (atBottom && desktop.matches) best = 'honors';
+        if (window.scrollY < 20) best = 'about';
+        setActive(best);
+      }
+
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function () {
+          setActive(t.getAttribute('href').slice(1));
+          clearTimeout(lockTimer);
+          lockTimer = setTimeout(function () { lockTimer = null; }, 1200);
+        });
+      });
+      window.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update);
+      update();
+    })();
+  </script>
 
 </body>
 </html>
