@@ -12,49 +12,50 @@
     .invite { font-family: "Cormorant Garamond", Garamond, Georgia, serif; font-style: italic; font-weight: 600; font-size: 1rem; line-height: 1.5; }
     .tabs-scroll { scrollbar-width: none; }
     .tabs-scroll::-webkit-scrollbar { display: none; }
-    .tab[aria-current="true"] { color: #4f46e5; border-bottom-color: #4f46e5; }
-    @media (max-width: 1023px) {
-      .tabs-scroll { -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 2rem; }
+    .section-anchor { scroll-margin-top: calc(var(--nav-h, 56px) + 16px); }
+    .tab[aria-current="true"] { color: #4338ca; background-color: #eef2ff; }
+    @media (min-width: 768px) {
+      .tab[aria-current="true"] { color: #4f46e5; background-color: transparent; border-bottom-color: #4f46e5; }
     }
   </style>
 </head>
 <body class="min-h-screen bg-slate-50 text-slate-800 font-sans antialiased">
 
   <nav class="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200" aria-label="Sections">
-    <div class="max-w-6xl mx-auto px-4">
-      <ul class="tabs-scroll relative flex gap-1 overflow-x-auto text-sm font-medium">
-        <li><a href="#about" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">About</a></li>
-        <li><a href="#research-interests" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Research Interests</a></li>
-        <li><a href="#publications" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Publications</a></li>
-        <li><a href="#talks" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Talks</a></li>
-        <li><a href="#positions" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Positions</a></li>
-        <li><a href="#teaching" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Teaching</a></li>
-        <li><a href="#supervision" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Supervision</a></li>
-        <li><a href="#honors" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Honors</a></li>
-        <li><a href="#contact" class="tab block whitespace-nowrap px-3 py-3.5 text-slate-500 hover:text-slate-900 border-b-2 border-transparent transition-colors">Contact</a></li>
+    <div class="max-w-6xl 2xl:max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <ul class="tabs-scroll flex flex-wrap justify-center gap-x-0.5 gap-y-1 py-2 text-xs font-medium sm:text-[13px] md:relative md:flex-nowrap md:justify-between md:gap-1 md:py-0 md:overflow-x-auto lg:text-sm xl:text-[15px]">
+        <li><a href="#about" class="tab block whitespace-nowrap rounded-full px-2 py-1.5 text-slate-500 hover:text-slate-900 transition-colors md:rounded-none md:px-2 md:py-3.5 md:border-b-2 md:border-transparent lg:px-3">About</a></li>
+        <li><a href="#research-interests" class="tab block whitespace-nowrap rounded-full px-2 py-1.5 text-slate-500 hover:text-slate-900 transition-colors md:rounded-none md:px-2 md:py-3.5 md:border-b-2 md:border-transparent lg:px-3"><span class="hidden lg:inline">Research </span>Interests</a></li>
+        <li><a href="#publications" class="tab block whitespace-nowrap rounded-full px-2 py-1.5 text-slate-500 hover:text-slate-900 transition-colors md:rounded-none md:px-2 md:py-3.5 md:border-b-2 md:border-transparent lg:px-3">Research</a></li>
+        <li><a href="#talks" class="tab block whitespace-nowrap rounded-full px-2 py-1.5 text-slate-500 hover:text-slate-900 transition-colors md:rounded-none md:px-2 md:py-3.5 md:border-b-2 md:border-transparent lg:px-3">Talks</a></li>
+        <li><a href="#positions" class="tab block whitespace-nowrap rounded-full px-2 py-1.5 text-slate-500 hover:text-slate-900 transition-colors md:rounded-none md:px-2 md:py-3.5 md:border-b-2 md:border-transparent lg:px-3">Positions</a></li>
+        <li><a href="#teaching" class="tab block whitespace-nowrap rounded-full px-2 py-1.5 text-slate-500 hover:text-slate-900 transition-colors md:rounded-none md:px-2 md:py-3.5 md:border-b-2 md:border-transparent lg:px-3">Teaching</a></li>
+        <li><a href="#supervision" class="tab block whitespace-nowrap rounded-full px-2 py-1.5 text-slate-500 hover:text-slate-900 transition-colors md:rounded-none md:px-2 md:py-3.5 md:border-b-2 md:border-transparent lg:px-3">Supervision</a></li>
+        <li><a href="#honors" class="tab block whitespace-nowrap rounded-full px-2 py-1.5 text-slate-500 hover:text-slate-900 transition-colors md:rounded-none md:px-2 md:py-3.5 md:border-b-2 md:border-transparent lg:px-3">Honors</a></li>
+        <li><a href="#contact" class="tab block whitespace-nowrap rounded-full px-2 py-1.5 text-slate-500 hover:text-slate-900 transition-colors md:rounded-none md:px-2 md:py-3.5 md:border-b-2 md:border-transparent lg:px-3">Contact</a></li>
       </ul>
     </div>
   </nav>
 
-  <div class="max-w-6xl mx-auto px-4 py-8 md:py-12 lg:py-16">
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+  <div class="max-w-6xl 2xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 md:py-12 lg:py-16">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 items-start">
       
-      <div class="lg:col-span-1 lg:sticky lg:top-20 space-y-6">
+      <div class="lg:col-span-1 space-y-6 md:space-y-0 md:grid md:grid-cols-2 md:gap-6 lg:block lg:space-y-6">
         
-        <div id="about" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 text-center lg:text-left space-y-4">
-          <div class="flex justify-center lg:justify-start">
-            <div class="w-44 h-44 rounded-2xl overflow-hidden border-2 border-slate-200 shadow-md bg-slate-100">
+        <div id="about" class="section-anchor md:col-span-2 bg-white rounded-2xl border border-slate-100 shadow-sm p-5 sm:p-6 text-center md:text-left space-y-4 md:space-y-0 md:grid md:grid-cols-[11rem_minmax(0,1fr)] md:gap-x-8 md:gap-y-4 lg:block lg:space-y-4">
+          <div class="flex justify-center md:justify-start md:row-span-4 md:self-start">
+            <div class="w-36 h-36 sm:w-44 sm:h-44 rounded-2xl overflow-hidden border-2 border-slate-200 shadow-md bg-slate-100">
               <img src="ab.jpeg" alt="Kanchan Bisht" class="w-full h-full object-cover">
             </div>
           </div>
           
-          <div class="space-y-1">
-            <h1 class="text-3xl font-bold tracking-tight text-slate-900">Kanchan Bisht</h1>
+          <div class="space-y-1 md:col-start-2">
+            <h1 class="text-3xl lg:text-[1.75rem] xl:text-3xl font-bold tracking-tight text-slate-900">Kanchan Bisht</h1>
             <p class="text-indigo-600 font-medium text-sm">Postdoctoral Researcher</p>
             <p class="text-slate-500 text-sm font-medium">Center of Cyber Security (CCS), IIT Hyderabad</p>
           </div>
           
-          <div class="text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-4 text-left space-y-3">
+          <div class="md:col-start-2 text-slate-600 text-sm leading-relaxed border-t border-slate-100 pt-4 text-left space-y-3">
             <p>
               My research lies at the intersection of cryptography, privacy, and secure authentication. I design and analyze advanced signature primitives, such as blind signatures, blind multi-signatures, and anonymous credentials with revocation, that offer strong security guarantees without revealing more about users than necessary. More recently, I have been exploring how to build these primitives in the post-quantum setting from lattices.
             </p>
@@ -63,11 +64,11 @@
             </p>
           </div>
 
-          <p class="invite border-l-2 border-indigo-400 pl-3 text-left text-slate-700">
-            I welcome discussions and collaborations on advanced signatures, privacy-preserving technologies (PETs), and lattice-based cryptography.
+          <p class="invite md:col-start-2 border-l-2 border-indigo-400 pl-3 text-left text-slate-700">
+            I am always happy to discuss related open problems and potential collaborations.
           </p>
           
-         <div class="grid grid-cols-2 gap-2 pt-2 text-xs">
+         <div class="md:col-start-2 grid grid-cols-2 gap-2 pt-2 text-xs">
             <a href="https://scholar.google.com/citations?user=B1_eRmMAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-2 px-3 bg-slate-50 border border-slate-200 rounded">
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm0 14L3 12.3V16c0 2.21 4.03 4 9 4s9-1.79 9-4v-3.7L12 17z"/></svg>
               Google Scholar
@@ -83,7 +84,7 @@
           </div>
         </div>
 
-       <div id="research-interests" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
+       <div id="research-interests" class="section-anchor bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
           <h2 class="text-sm font-bold uppercase tracking-wider text-slate-400">Research Interests</h2>
           <div class="flex flex-wrap gap-2">
             <span class="px-3 py-1 bg-indigo-50/60 text-indigo-700 text-xs font-medium rounded-lg border border-indigo-100/40">Privacy-Preserving Auth</span>
@@ -95,7 +96,7 @@
           </div>
         </div>
 
-        <div id="contact" class="scroll-mt-20 bg-slate-900 text-slate-200 rounded-2xl p-6 space-y-4 shadow-sm">
+        <div id="contact" class="section-anchor bg-slate-900 text-slate-200 rounded-2xl p-6 space-y-4 shadow-sm">
           <h2 class="text-sm font-bold uppercase tracking-wider text-slate-400">Contact</h2>
           <div class="space-y-3 text-xs md:text-sm">
             <a href="mailto:kanchan.bisht@prjt.cse.iith.ac.in" class="flex items-center gap-3 hover:text-white transition-colors group">
@@ -113,7 +114,7 @@
 
       <div class="lg:col-span-2 space-y-6">
 
-        <section id="publications" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 md:p-8 space-y-6">
+        <section id="publications" class="section-anchor bg-white rounded-2xl border border-slate-100 shadow-sm p-6 md:p-8 space-y-6">
           <div class="border-b border-slate-100 pb-4">
             <h2 class="text-2xl font-bold tracking-tight text-slate-900">Selected Publications</h2>
           </div>
@@ -171,7 +172,7 @@
           </div>
         </section>
 
-        <section id="talks" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 md:p-8 space-y-6">
+        <section id="talks" class="section-anchor bg-white rounded-2xl border border-slate-100 shadow-sm p-6 md:p-8 space-y-6">
           <div class="border-b border-slate-100 pb-4">
             <h2 class="text-2xl font-bold tracking-tight text-slate-900">Talks & Presentations</h2>
           </div>
@@ -213,7 +214,7 @@
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-            <section id="positions" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
+            <section id="positions" class="section-anchor bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
               <h2 class="text-xl font-bold tracking-tight text-slate-900 border-b border-slate-100 pb-3">Positions</h2>
               <div class="space-y-3 text-xs md:text-sm">
                 <div>
@@ -224,7 +225,7 @@
               </div>
             </section>
 
-            <section id="teaching" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
+            <section id="teaching" class="section-anchor bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
               <h2 class="text-xl font-bold tracking-tight text-slate-900 border-b border-slate-100 pb-3">Teaching Experience</h2>
               <div class="space-y-3 text-xs md:text-sm">
                 <div>
@@ -240,7 +241,7 @@
               </div>
             </section>
 
-            <section id="supervision" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
+            <section id="supervision" class="section-anchor bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
               <h2 class="text-xl font-bold tracking-tight text-slate-900 border-b border-slate-100 pb-3">Student Supervision</h2>
               <div class="space-y-3 text-xs md:text-sm">
                 <div>
@@ -252,7 +253,7 @@
               </div>
             </section>
 
-            <section id="honors" class="scroll-mt-20 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
+            <section id="honors" class="section-anchor bg-white rounded-2xl border border-slate-100 shadow-sm p-6 space-y-4">
               <h2 class="text-xl font-bold tracking-tight text-slate-900 border-b border-slate-100 pb-3">Honors & Fellowships</h2>
               <ul class="space-y-2 text-sm text-slate-700 font-medium">
                 <li class="flex items-center gap-2">
@@ -279,6 +280,9 @@
       var desktop = window.matchMedia('(min-width: 1024px)');
       var sidebarIds = ['about', 'research-interests', 'contact'];
       var lockTimer = null;
+      var nav = document.querySelector('nav');
+      function navHeight() { return nav ? nav.getBoundingClientRect().height : 56; }
+      function syncNavHeight() { document.documentElement.style.setProperty('--nav-h', navHeight() + 'px'); }
 
       function setActive(id) {
         tabs.forEach(function (t) {
@@ -296,7 +300,7 @@
 
       function update() {
         if (lockTimer) return;
-        var y = window.scrollY + 120;
+        var y = window.scrollY + navHeight() + 60;
         var best = 'about', bestTop = -Infinity;
         tabs.forEach(function (t) {
           var id = t.getAttribute('href').slice(1);
@@ -321,7 +325,8 @@
         });
       });
       window.addEventListener('scroll', update, { passive: true });
-      window.addEventListener('resize', update);
+      window.addEventListener('resize', function () { syncNavHeight(); update(); });
+      syncNavHeight();
       update();
     })();
   </script>
